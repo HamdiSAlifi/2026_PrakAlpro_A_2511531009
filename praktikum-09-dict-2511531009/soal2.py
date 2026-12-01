@@ -7,5 +7,10 @@ print(len(class_group | batch_group))   # 2c
 print(class_group ^ batch_group)    # 2d
 print("Fajar" in class_group)       # 2e
 
-new_group = {}
-new_group.add = {"Andi"}
+print()
+# new_group = {}
+# new_group.add = {"Andi"}
+
+new_group = set()
+new_group.add("Andi")
+print(new_group)
